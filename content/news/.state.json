@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2611.21609v1",
+  "lastSeenId": "http://arxiv.org/abs/2611.23227v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -86,6 +86,7 @@
     "quantum-logic-detection-of-rotationally-inelastic-collisions",
     "long-lived-light-driven-bimagnons-at-finite-momentum-in-nio",
     "real-time-simulation-of-scattering-in-4-theory-localized-exc",
-    "double-quantum-dots-as-dynamical-impurities-in-one-dimension"
+    "double-quantum-dots-as-dynamical-impurities-in-one-dimension",
+    "expressivity-of-two-dimensional-gaussian-fermion-tensor-netw"
   ]
 }
