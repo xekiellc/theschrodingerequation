@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ephemeris-aided phase correction proposed for Doppler-vulnerable satellite QKD — The Schrödinger Equation</title>
+<meta name="description" content="A preprint models how satellite motion distorts time-bin entanglement phases and proposes a witness-field feed-forward fix.">
+<link rel="canonical" href="https://theschrodingerequation.com/news/doppler-effect-on-dual-downlink-time-bin-quantum-key-distrib/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YPTR1K4Y5G"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+  gtag("config", "G-YPTR1K4Y5G");
+</script>
+<style>
+  .post-body{ max-width:640px; margin:0 auto; color:var(--chalk-dim); font-size:15.5px; line-height:1.75; }
+  .post-body p{margin:0 0 16px;}
+  .post-meta{ text-align:center; font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--chalk-dim); margin-bottom:32px; }
+  .post-source{ text-align:center; margin-top:40px; font-family:'IBM Plex Mono', monospace; font-size:12px; }
+  .post-source a{ color:var(--teal); }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="../../" class="brand"><span class="psi">Ψ</span><span class="psi-sq">|Ψ|²</span> THE SCHRÖDINGER EQUATION</a>
+    <nav class="links">
+      <a href="../../equation/">Equation</a>
+      <a href="../../quantum-101/">Concepts</a>
+      <a href="../../weird-stuff/">Weird Stuff</a>
+      <a href="../../experiments/">Experiments</a>
+      <a href="../../people/">People</a>
+      <a href="../../applications/">Applications</a>
+      <a href="../../frontier/">Frontier</a>
+      <a href="../../news/">News</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-eyebrow"><span class="tag tag-thought">Preprint — Not Peer-Reviewed</span></div>
+  <h1 class="page-title">Ephemeris-aided phase correction proposed for Doppler-vulnerable satellite QKD</h1>
+  <p class="page-sub">A preprint models how satellite motion distorts time-bin entanglement phases and proposes a witness-field feed-forward fix.</p>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<section>
+  <div class="wrap">
+    <div class="post-meta">November 18, 2026</div>
+    <div class="post-body"><p>An unreviewed preprint posted to arXiv analyzes a concrete threat to satellite-based quantum key distribution: the Doppler shifts introduced when a low-Earth-orbit satellite distributes time-bin-entangled photon pairs to two independent optical ground stations. While the effect on the physical time-bin separation is modest—simulations of a LEO pass show it changing by at most 8.8 femtoseconds per link—the cumulative carrier phase shift reaches roughly 38 radians, enough to substantially degrade the phase-basis correlations on which BBM92 entangled-photon QKD depends.</p><p>The authors identify a structurally useful feature of the problem: after calibrating at zero Doppler, the total phase error separates cleanly into independent contributions from each downlink, meaning each ground station can correct its own phase locally without exchanging real-time phase information with the other. Building on this, they propose an ephemeris-assisted feed-forward architecture in which a classical "witness" field co-propagates with the quantum signal through an auxiliary interferometer; the inferred Doppler phase is then compensated on the quantum channel via a phase modulator. In a noise-free model, sampling and correcting at just 1 Hz keeps the phase-basis quantum bit error rate below 2% and preserves 93% of the ideal asymptotic key yield.</p><p>Across 18 simulated accumulated passes, the corrected finite secret key reaches 95% of its uncorrected ideal length. By contrast, relying solely on ephemeris data to relabel parity—without optical phase correction—achieves only around 8%, underscoring the necessity of active optical compensation. The work is a theoretical and simulation study; the proposed hardware architecture has not yet been experimentally demonstrated, and the results have not undergone peer review.</p></div>
+    <div class="post-source">Source: <a href="http://arxiv.org/abs/2611.24369v1" target="_blank" rel="noopener">http://arxiv.org/abs/2611.24369v1</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-psi">Ψ</div>
+    <div class="footer-note">THE SCHRÖDINGER EQUATION</div>
+  </div>
+</footer>
+
+</body>
+</html>
