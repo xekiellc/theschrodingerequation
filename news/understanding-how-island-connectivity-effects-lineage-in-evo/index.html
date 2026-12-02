@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Island topology shapes lineage spread in quantum circuit evolution, not final fitness — The Schrödinger Equation</title>
+<meta name="description" content="A preprint study finds connectivity topology affects how quickly winning genomes propagate across subpopulations in evolutionary quantum circuit search, but not measurably the outcome.">
+<link rel="canonical" href="https://theschrodingerequation.com/news/understanding-how-island-connectivity-effects-lineage-in-evo/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YPTR1K4Y5G"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+  gtag("config", "G-YPTR1K4Y5G");
+</script>
+<style>
+  .post-body{ max-width:640px; margin:0 auto; color:var(--chalk-dim); font-size:15.5px; line-height:1.75; }
+  .post-body p{margin:0 0 16px;}
+  .post-meta{ text-align:center; font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--chalk-dim); margin-bottom:32px; }
+  .post-source{ text-align:center; margin-top:40px; font-family:'IBM Plex Mono', monospace; font-size:12px; }
+  .post-source a{ color:var(--teal); }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="../../" class="brand"><span class="psi">Ψ</span><span class="psi-sq">|Ψ|²</span> THE SCHRÖDINGER EQUATION</a>
+    <nav class="links">
+      <a href="../../equation/">Equation</a>
+      <a href="../../quantum-101/">Concepts</a>
+      <a href="../../weird-stuff/">Weird Stuff</a>
+      <a href="../../experiments/">Experiments</a>
+      <a href="../../people/">People</a>
+      <a href="../../applications/">Applications</a>
+      <a href="../../frontier/">Frontier</a>
+      <a href="../../news/">News</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-eyebrow"><span class="tag tag-thought">Preprint — Not Peer-Reviewed</span></div>
+  <h1 class="page-title">Island topology shapes lineage spread in quantum circuit evolution, not final fitness</h1>
+  <p class="page-sub">A preprint study finds connectivity topology affects how quickly winning genomes propagate across subpopulations in evolutionary quantum circuit search, but not measurably the outcome.</p>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<section>
+  <div class="wrap">
+    <div class="post-meta">December 1, 2026</div>
+    <div class="post-body"><p>This is an unreviewed preprint posted to arXiv and has not yet undergone peer review. The work examines how the wiring between subpopulations — so-called island topologies — influences an asynchronous neuroevolution framework called EXAQC, which jointly searches for variational quantum circuit architectures and tunes their parameters simultaneously. The authors compare six topology types (fully connected, ring, star, mesh, tree, and random) across a broad benchmark suite spanning tabular UCI datasets, image classification, and reinforcement learning environments.</p><p>The paper's central finding, as stated by the authors, is that topology governs the speed at which a newly discovered high-fitness genome propagates its descendants across the island population, not the final quality of solutions found. Under full connectivity, descendants of a new global best reach half of all islands in the fewest generational steps; sparser topologies slow this diffusion, and the star topology funnels cross-island parent selection through a single hub. Within the evaluation budgets tested, the authors report no statistically significant differences in final fitness attributable to topology choice.</p><p>A secondary finding concerns what the authors call 'stale evaluations' — cases where a child's fitness assessment becomes outdated because its home island went extinct during training. The paper reports stale evaluations constitute roughly 2% of children on tabular tasks, rising to 29% on image tasks and 18% in reinforcement learning, where they consume approximately 22% of total training time. The authors argue these results motivate closer study of how lineage spread interacts with population diversity, and suggest that extinction policies should account for evaluations still in progress at the time an island collapses.</p></div>
+    <div class="post-source">Source: <a href="http://arxiv.org/abs/2612.02426v1" target="_blank" rel="noopener">http://arxiv.org/abs/2612.02426v1</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-psi">Ψ</div>
+    <div class="footer-note">THE SCHRÖDINGER EQUATION</div>
+  </div>
+</footer>
+
+</body>
+</html>

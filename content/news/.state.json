@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2611.24928v1",
+  "lastSeenId": "http://arxiv.org/abs/2612.02426v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -89,6 +89,7 @@
     "double-quantum-dots-as-dynamical-impurities-in-one-dimension",
     "expressivity-of-two-dimensional-gaussian-fermion-tensor-netw",
     "doppler-effect-on-dual-downlink-time-bin-quantum-key-distrib",
-    "residual-allan-stability-under-periodic-auxiliary-ramsey-sam"
+    "residual-allan-stability-under-periodic-auxiliary-ramsey-sam",
+    "understanding-how-island-connectivity-effects-lineage-in-evo"
   ]
 }
