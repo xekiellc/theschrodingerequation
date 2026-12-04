@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2612.04346v1",
+  "lastSeenId": "http://arxiv.org/abs/2612.06317v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -91,6 +91,7 @@
     "doppler-effect-on-dual-downlink-time-bin-quantum-key-distrib",
     "residual-allan-stability-under-periodic-auxiliary-ramsey-sam",
     "understanding-how-island-connectivity-effects-lineage-in-evo",
-    "thermodynamic-uncertainty-relations-for-a-chiral-three-termi"
+    "thermodynamic-uncertainty-relations-for-a-chiral-three-termi",
+    "polaron-quantum-zeno-effect-and-many-body-entanglement-dynam"
   ]
 }
