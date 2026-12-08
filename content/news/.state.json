@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2612.07973v1",
+  "lastSeenId": "http://arxiv.org/abs/2612.10926v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -93,6 +93,7 @@
     "understanding-how-island-connectivity-effects-lineage-in-evo",
     "thermodynamic-uncertainty-relations-for-a-chiral-three-termi",
     "polaron-quantum-zeno-effect-and-many-body-entanglement-dynam",
-    "integrable-landau-zener-hamiltonians-of-majorana-fermions"
+    "integrable-landau-zener-hamiltonians-of-majorana-fermions",
+    "noise-aware-simulation-and-finite-check-analysis-of-local-op"
   ]
 }
