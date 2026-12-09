@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Networked quantum computers could crack crypto keys within blockchain windows — The Schrödinger Equation</title>
+<meta name="description" content="A preprint claims small fleets of primed quantum machines could recover secp256k1 private keys in ~21 seconds.">
+<link rel="canonical" href="https://theschrodingerequation.com/news/quantum-attacks-on-elliptic-curve-cryptography-within-the-bl/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YPTR1K4Y5G"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+  gtag("config", "G-YPTR1K4Y5G");
+</script>
+<style>
+  .post-body{ max-width:640px; margin:0 auto; color:var(--chalk-dim); font-size:15.5px; line-height:1.75; }
+  .post-body p{margin:0 0 16px;}
+  .post-meta{ text-align:center; font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--chalk-dim); margin-bottom:32px; }
+  .post-source{ text-align:center; margin-top:40px; font-family:'IBM Plex Mono', monospace; font-size:12px; }
+  .post-source a{ color:var(--teal); }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="../../" class="brand"><span class="psi">Ψ</span><span class="psi-sq">|Ψ|²</span> THE SCHRÖDINGER EQUATION</a>
+    <nav class="links">
+      <a href="../../equation/">Equation</a>
+      <a href="../../quantum-101/">Concepts</a>
+      <a href="../../weird-stuff/">Weird Stuff</a>
+      <a href="../../experiments/">Experiments</a>
+      <a href="../../people/">People</a>
+      <a href="../../applications/">Applications</a>
+      <a href="../../frontier/">Frontier</a>
+      <a href="../../news/">News</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-eyebrow"><span class="tag tag-thought">Preprint — Not Peer-Reviewed</span></div>
+  <h1 class="page-title">Networked quantum computers could crack crypto keys within blockchain windows</h1>
+  <p class="page-sub">A preprint claims small fleets of primed quantum machines could recover secp256k1 private keys in ~21 seconds.</p>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<section>
+  <div class="wrap">
+    <div class="post-meta">December 8, 2026</div>
+    <div class="post-body"><p>An unreviewed preprint posted to arXiv argues that distributing a modified form of Shor's algorithm across a network of coordinated quantum computers could dramatically reduce the time needed to recover elliptic-curve private keys — potentially within the transaction confirmation windows used by major cryptocurrencies such as Bitcoin and Ethereum. The paper has not yet undergone peer review, and its conclusions should be treated accordingly.</p><p>The authors identify a structural division in Shor's algorithm for the discrete logarithm problem: a <em>pre-key phase</em> that depends only on the group parameters, and a <em>post-key phase</em> that depends on the specific target public key. By priming multiple machines during the pre-key phase — either classically networked (the paper claims up to 37 machines suffice) or quantumly entangled beforehand (as few as 13) — the computationally expensive post-key phase collapses to roughly one windowed group operation. The authors estimate this yields a private-key recovery time of approximately 21 seconds on a fast-clock superconducting architecture targeting secp256k1, the curve used by Bitcoin and Ethereum. Crucially, once primed, the same fleet state can be reused against multiple distinct keys.</p><p>The paper further claims this would raise the success probability of so-called on-spend attacks in Bitcoin — intercepting a key during the brief window it is exposed at transaction broadcast — from roughly 61% to 96%, and asserts that Ethereum would become vulnerable to such attacks for the first time under this scheme. These are significant claims that rest on assumed hardware parameters and architectural projections not yet realized experimentally; the resource estimates and attack feasibility analyses require independent expert scrutiny before any practical conclusions can be drawn.</p></div>
+    <div class="post-source">Source: <a href="http://arxiv.org/abs/2612.13694v1" target="_blank" rel="noopener">http://arxiv.org/abs/2612.13694v1</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-psi">Ψ</div>
+    <div class="footer-note">THE SCHRÖDINGER EQUATION</div>
+  </div>
+</footer>
+
+</body>
+</html>

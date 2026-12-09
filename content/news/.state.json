@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2612.11714v1",
+  "lastSeenId": "http://arxiv.org/abs/2612.13694v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -95,6 +95,7 @@
     "polaron-quantum-zeno-effect-and-many-body-entanglement-dynam",
     "integrable-landau-zener-hamiltonians-of-majorana-fermions",
     "noise-aware-simulation-and-finite-check-analysis-of-local-op",
-    "low-overhead-quantum-memories-with-higher-weight-stabilizers"
+    "low-overhead-quantum-memories-with-higher-weight-stabilizers",
+    "quantum-attacks-on-elliptic-curve-cryptography-within-the-bl"
   ]
 }
