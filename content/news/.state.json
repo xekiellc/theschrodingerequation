@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2612.13694v1",
+  "lastSeenId": "http://arxiv.org/abs/2612.15480v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -96,6 +96,7 @@
     "integrable-landau-zener-hamiltonians-of-majorana-fermions",
     "noise-aware-simulation-and-finite-check-analysis-of-local-op",
     "low-overhead-quantum-memories-with-higher-weight-stabilizers",
-    "quantum-attacks-on-elliptic-curve-cryptography-within-the-bl"
+    "quantum-attacks-on-elliptic-curve-cryptography-within-the-bl",
+    "how-squeezing-shapes-the-relations-between-heat-spin-and-pho"
   ]
 }
