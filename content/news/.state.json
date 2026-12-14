@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2612.17341v1",
+  "lastSeenId": "http://arxiv.org/abs/2612.19025v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -98,6 +98,7 @@
     "low-overhead-quantum-memories-with-higher-weight-stabilizers",
     "quantum-attacks-on-elliptic-curve-cryptography-within-the-bl",
     "how-squeezing-shapes-the-relations-between-heat-spin-and-pho",
-    "nanocavity-enabled-anti-stokes-initialisation-of-trions-in-q"
+    "nanocavity-enabled-anti-stokes-initialisation-of-trions-in-q",
+    "multifractality-meets-quantum-designs"
   ]
 }
