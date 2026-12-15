@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quantum seeding shows measurable but small edge on binary sequence problem — The Schrödinger Equation</title>
+<meta name="description" content="A hybrid quantum-classical method for LABS beats random baselines on IBM hardware, but falls far short of best-known solutions.">
+<link rel="canonical" href="https://theschrodingerequation.com/news/bloqseed-a-matched-control-hardware-test-of-a-quantum-seedin/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YPTR1K4Y5G"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+  gtag("config", "G-YPTR1K4Y5G");
+</script>
+<style>
+  .post-body{ max-width:640px; margin:0 auto; color:var(--chalk-dim); font-size:15.5px; line-height:1.75; }
+  .post-body p{margin:0 0 16px;}
+  .post-meta{ text-align:center; font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--chalk-dim); margin-bottom:32px; }
+  .post-source{ text-align:center; margin-top:40px; font-family:'IBM Plex Mono', monospace; font-size:12px; }
+  .post-source a{ color:var(--teal); }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="../../" class="brand"><span class="psi">Ψ</span><span class="psi-sq">|Ψ|²</span> THE SCHRÖDINGER EQUATION</a>
+    <nav class="links">
+      <a href="../../equation/">Equation</a>
+      <a href="../../quantum-101/">Concepts</a>
+      <a href="../../weird-stuff/">Weird Stuff</a>
+      <a href="../../experiments/">Experiments</a>
+      <a href="../../people/">People</a>
+      <a href="../../applications/">Applications</a>
+      <a href="../../frontier/">Frontier</a>
+      <a href="../../news/">News</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-eyebrow"><span class="tag tag-thought">Preprint — Not Peer-Reviewed</span></div>
+  <h1 class="page-title">Quantum seeding shows measurable but small edge on binary sequence problem</h1>
+  <p class="page-sub">A hybrid quantum-classical method for LABS beats random baselines on IBM hardware, but falls far short of best-known solutions.</p>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<section>
+  <div class="wrap">
+    <div class="post-meta">December 14, 2026</div>
+    <div class="post-body"><p>An unreviewed preprint posted to arXiv describes BloqSeed, a hybrid approach to the low-autocorrelation binary sequence (LABS) problem in which a shallow quantum circuit running on IBM Heron processors generates candidate sequences that seed a classical memetic tabu search. The quantum stage uses a skew-symmetric encoding that maps each free spin to a single qubit, requiring 10–33 qubits for sequence lengths N = 21–67. To isolate the encoding's contribution, every experimental circuit was paired with a gate-for-gate control whose coefficients carried random signs — a matched-control design intended to factor out hardware noise and circuit-structure effects.</p><p>The encoded circuits consistently produced lower mean energies than their controls across all 13 tested lengths on both processors, with statistically significant z-scores ranging from 2.5 to 23 at smaller sizes and 3.3 to 6.7 at the larger ones. The authors also report that a noise model fitted on smaller instances predicted the signal magnitude at N = 53–67 to within 0.005 standard deviations before those runs were executed. Nevertheless, the paper is explicit about the limitations: at N = 67 the mean energy sits only 0.7–1.0% below random sampling, and the best energies sampled on hardware (505–553) remain far from the best known value of 241. No speedup over classical methods is demonstrated, and solution quality is not competitive.</p><p>In noiseless simulation, a deeper version of the quantum stage scales as roughly 1.40^N for sampling the optimum (N = 12–28), compared to 2.1^N for random sampling — a meaningful asymptotic difference that current hardware noise prevents from being realised in practice. When seeding does place an optimal sequence among the candidates, search cost drops to about 0.21× the unseeded baseline; when it does not, seeded and unseeded searches are statistically indistinguishable. As an unreviewed preprint, these results await independent scrutiny before any broader conclusions about quantum advantage on combinatorial optimisation can be drawn.</p></div>
+    <div class="post-source">Source: <a href="http://arxiv.org/abs/2612.22202v1" target="_blank" rel="noopener">http://arxiv.org/abs/2612.22202v1</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-psi">Ψ</div>
+    <div class="footer-note">THE SCHRÖDINGER EQUATION</div>
+  </div>
+</footer>
+
+</body>
+</html>
