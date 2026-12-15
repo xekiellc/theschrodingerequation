@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2612.22202v1",
+  "lastSeenId": "http://arxiv.org/abs/2612.22958v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -100,6 +100,7 @@
     "how-squeezing-shapes-the-relations-between-heat-spin-and-pho",
     "nanocavity-enabled-anti-stokes-initialisation-of-trions-in-q",
     "multifractality-meets-quantum-designs",
-    "bloqseed-a-matched-control-hardware-test-of-a-quantum-seedin"
+    "bloqseed-a-matched-control-hardware-test-of-a-quantum-seedin",
+    "hilbert-space-staggering-for-model-non-hermitian-operators"
   ]
 }
