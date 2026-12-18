@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2612.27222v1",
+  "lastSeenId": "http://arxiv.org/abs/2612.29440v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -103,6 +103,7 @@
     "bloqseed-a-matched-control-hardware-test-of-a-quantum-seedin",
     "hilbert-space-staggering-for-model-non-hermitian-operators",
     "classical-verification-of-quantum-computation-without-struct",
-    "quantum-simulation-of-monopole-dynamics-in-three-dimensional"
+    "quantum-simulation-of-monopole-dynamics-in-three-dimensional",
+    "algebraic-structures-from-lattice-surgery-on-hopf-algebra-su"
   ]
 }
