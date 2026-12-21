@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2612.29440v1",
+  "lastSeenId": "http://arxiv.org/abs/2612.31354v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -104,6 +104,7 @@
     "hilbert-space-staggering-for-model-non-hermitian-operators",
     "classical-verification-of-quantum-computation-without-struct",
     "quantum-simulation-of-monopole-dynamics-in-three-dimensional",
-    "algebraic-structures-from-lattice-surgery-on-hopf-algebra-su"
+    "algebraic-structures-from-lattice-surgery-on-hopf-algebra-su",
+    "bypassing-slow-metastable-relaxation-by-shaping-quantum-fluc"
   ]
 }
