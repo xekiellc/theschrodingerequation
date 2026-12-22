@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2612.31354v1",
+  "lastSeenId": "http://arxiv.org/abs/2612.33681v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -105,6 +105,7 @@
     "classical-verification-of-quantum-computation-without-struct",
     "quantum-simulation-of-monopole-dynamics-in-three-dimensional",
     "algebraic-structures-from-lattice-surgery-on-hopf-algebra-su",
-    "bypassing-slow-metastable-relaxation-by-shaping-quantum-fluc"
+    "bypassing-slow-metastable-relaxation-by-shaping-quantum-fluc",
+    "a-distinguishing-observable-for-pilot-wave-theories-on-close"
   ]
 }
