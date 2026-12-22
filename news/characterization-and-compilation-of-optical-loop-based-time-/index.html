@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loop-based time-bin interferometers implement only a sparse unitary subset — The Schrödinger Equation</title>
+<meta name="description" content="A preprint characterizes exactly which unitaries are realizable in loop-based optical interferometers and offers an efficient compilation algorithm.">
+<link rel="canonical" href="https://theschrodingerequation.com/news/characterization-and-compilation-of-optical-loop-based-time-/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YPTR1K4Y5G"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+  gtag("config", "G-YPTR1K4Y5G");
+</script>
+<style>
+  .post-body{ max-width:640px; margin:0 auto; color:var(--chalk-dim); font-size:15.5px; line-height:1.75; }
+  .post-body p{margin:0 0 16px;}
+  .post-meta{ text-align:center; font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--chalk-dim); margin-bottom:32px; }
+  .post-source{ text-align:center; margin-top:40px; font-family:'IBM Plex Mono', monospace; font-size:12px; }
+  .post-source a{ color:var(--teal); }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="../../" class="brand"><span class="psi">Ψ</span><span class="psi-sq">|Ψ|²</span> THE SCHRÖDINGER EQUATION</a>
+    <nav class="links">
+      <a href="../../equation/">Equation</a>
+      <a href="../../quantum-101/">Concepts</a>
+      <a href="../../weird-stuff/">Weird Stuff</a>
+      <a href="../../experiments/">Experiments</a>
+      <a href="../../people/">People</a>
+      <a href="../../applications/">Applications</a>
+      <a href="../../frontier/">Frontier</a>
+      <a href="../../news/">News</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-eyebrow"><span class="tag tag-thought">Preprint — Not Peer-Reviewed</span></div>
+  <h1 class="page-title">Loop-based time-bin interferometers implement only a sparse unitary subset</h1>
+  <p class="page-sub">A preprint characterizes exactly which unitaries are realizable in loop-based optical interferometers and offers an efficient compilation algorithm.</p>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<section>
+  <div class="wrap">
+    <div class="post-meta">December 21, 2026</div>
+    <div class="post-body"><p>An unreviewed preprint posted to arXiv examines a fundamental constraint in photonic quantum computing: not every unitary transformation can be implemented on a loop-based time-bin interferometer, the architecture underlying several Gaussian boson sampling experiments. The authors focus on <em>divisible sequential composites</em>—designs where each optical loop length divides the next—and derive necessary and sufficient conditions for a target unitary matrix to be realizable up to independent output phases. Those conditions reduce to vanishing matrix entries and rank bounds on submatrices, expressible as polynomial equations, meaning the implementable unitaries form a <em>real algebraic subset</em> of the full unitary group U(m).</p><p>For strictly increasing loop lengths, the paper determines the real dimension of this implementable set and proves it is nowhere dense and carries Haar measure zero in U(m) for m ≥ 4. In plain terms: the reachable transformations are a negligibly thin slice of all possible unitaries, growing at most as O(m log m) in dimension rather than the O(m²) of the full unitary group. This has direct implications for how problem instances can be encoded when using such hardware for computational tasks—the architectural constraints are more severe than might be assumed.</p><p>Alongside the structural results, the authors present a compilation algorithm that decides in exact arithmetic whether a given unitary is implementable, and if so, returns the required beamsplitter parameters. For strictly increasing loop lengths the algorithm runs in O(m³) arithmetic operations with O(m²) memory, making it practically tractable. The results are stated for passive linear interferometers and are independent of the optical input state. As with all arXiv preprints, these claims have not yet undergone peer review.</p></div>
+    <div class="post-source">Source: <a href="http://arxiv.org/abs/2612.35526v1" target="_blank" rel="noopener">http://arxiv.org/abs/2612.35526v1</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-psi">Ψ</div>
+    <div class="footer-note">THE SCHRÖDINGER EQUATION</div>
+  </div>
+</footer>
+
+</body>
+</html>
