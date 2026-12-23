@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2612.35526v1",
+  "lastSeenId": "http://arxiv.org/abs/2612.37750v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -107,6 +107,7 @@
     "algebraic-structures-from-lattice-surgery-on-hopf-algebra-su",
     "bypassing-slow-metastable-relaxation-by-shaping-quantum-fluc",
     "a-distinguishing-observable-for-pilot-wave-theories-on-close",
-    "characterization-and-compilation-of-optical-loop-based-time-"
+    "characterization-and-compilation-of-optical-loop-based-time-",
+    "testing-the-classicality-of-spin-at-particle-colliders"
   ]
 }
