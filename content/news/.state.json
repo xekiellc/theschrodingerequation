@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2612.37750v1",
+  "lastSeenId": "http://arxiv.org/abs/2612.39764v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -108,6 +108,7 @@
     "bypassing-slow-metastable-relaxation-by-shaping-quantum-fluc",
     "a-distinguishing-observable-for-pilot-wave-theories-on-close",
     "characterization-and-compilation-of-optical-loop-based-time-",
-    "testing-the-classicality-of-spin-at-particle-colliders"
+    "testing-the-classicality-of-spin-at-particle-colliders",
+    "morita-equivalence-and-quantum-complementarity-in-m2-branes"
   ]
 }
