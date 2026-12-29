@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2612.43524v1",
+  "lastSeenId": "http://arxiv.org/abs/2612.45393v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -111,6 +111,7 @@
     "testing-the-classicality-of-spin-at-particle-colliders",
     "morita-equivalence-and-quantum-complementarity-in-m2-branes",
     "quantum-optics-with-native-excitations-of-a-quantum-magnet",
-    "less-light-sends-entanglement-farther-in-a-quantum-magnet"
+    "less-light-sends-entanglement-farther-in-a-quantum-magnet",
+    "bigger-polygons-better-holography-qudit-error-correcting-cod"
   ]
 }
