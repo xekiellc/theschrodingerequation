@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2612.45393v1",
+  "lastSeenId": "http://arxiv.org/abs/2612.47185v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -112,6 +112,7 @@
     "morita-equivalence-and-quantum-complementarity-in-m2-branes",
     "quantum-optics-with-native-excitations-of-a-quantum-magnet",
     "less-light-sends-entanglement-farther-in-a-quantum-magnet",
-    "bigger-polygons-better-holography-qudit-error-correcting-cod"
+    "bigger-polygons-better-holography-qudit-error-correcting-cod",
+    "bound-states-and-non-hermitian-skin-effects-on-ordinary-latt"
   ]
 }
