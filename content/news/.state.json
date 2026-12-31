@@ -1,5 +1,5 @@
 {
-  "lastSeenId": "http://arxiv.org/abs/2612.47185v1",
+  "lastSeenId": "http://arxiv.org/abs/2612.49158v1",
   "publishedSlugs": [
     "gpu-implementation-of-mixed-quantum-classical-liouville-mole",
     "classical-adversarial-fault-tolerance-and-pcps",
@@ -113,6 +113,7 @@
     "quantum-optics-with-native-excitations-of-a-quantum-magnet",
     "less-light-sends-entanglement-farther-in-a-quantum-magnet",
     "bigger-polygons-better-holography-qudit-error-correcting-cod",
-    "bound-states-and-non-hermitian-skin-effects-on-ordinary-latt"
+    "bound-states-and-non-hermitian-skin-effects-on-ordinary-latt",
+    "azimuthal-hanbury-brown-twiss-effect"
   ]
 }
