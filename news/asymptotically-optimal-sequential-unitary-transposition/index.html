@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exact cost of transposing an unknown unitary pinned to (1/4)d ln d queries — The Schrödinger Equation</title>
+<meta name="description" content="A preprint derives tight sequential query complexity for implementing the transpose of an unknown d-dimensional unitary operation.">
+<link rel="canonical" href="https://theschrodingerequation.com/news/asymptotically-optimal-sequential-unitary-transposition/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YPTR1K4Y5G"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+  gtag("config", "G-YPTR1K4Y5G");
+</script>
+<style>
+  .post-body{ max-width:640px; margin:0 auto; color:var(--chalk-dim); font-size:15.5px; line-height:1.75; }
+  .post-body p{margin:0 0 16px;}
+  .post-meta{ text-align:center; font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--chalk-dim); margin-bottom:32px; }
+  .post-source{ text-align:center; margin-top:40px; font-family:'IBM Plex Mono', monospace; font-size:12px; }
+  .post-source a{ color:var(--teal); }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="../../" class="brand"><span class="psi">Ψ</span><span class="psi-sq">|Ψ|²</span> THE SCHRÖDINGER EQUATION</a>
+    <nav class="links">
+      <a href="../../equation/">Equation</a>
+      <a href="../../quantum-101/">Concepts</a>
+      <a href="../../weird-stuff/">Weird Stuff</a>
+      <a href="../../experiments/">Experiments</a>
+      <a href="../../people/">People</a>
+      <a href="../../applications/">Applications</a>
+      <a href="../../frontier/">Frontier</a>
+      <a href="../../news/">News</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-eyebrow"><span class="tag tag-thought">Preprint — Not Peer-Reviewed</span></div>
+  <h1 class="page-title">Exact cost of transposing an unknown unitary pinned to (1/4)d ln d queries</h1>
+  <p class="page-sub">A preprint derives tight sequential query complexity for implementing the transpose of an unknown d-dimensional unitary operation.</p>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<section>
+  <div class="wrap">
+    <div class="post-meta">December 31, 2026</div>
+    <div class="post-body"><p>An unreviewed preprint posted to arXiv establishes asymptotically tight bounds on how many times one must query an unknown <em>d</em>-dimensional unitary — without access to its inverse — in order to implement its transpose. The authors prove that exact deterministic transposition requires exactly (1/4 + o(1))<em>d</em> ln <em>d</em> sequential forward queries, and that imposing the additional constraint of resetting all auxiliary registers between queries doubles the leading constant to (1/2 + o(1))<em>d</em> ln <em>d</em>.</p><p>The paper also characterizes approximate transposition: achieving any fixed positive Haar-average entanglement fidelity turns out to carry the same leading-order query cost as exact transposition, meaning high-fidelity approximation offers no asymptotic savings. Conversely, with a fixed <em>fraction</em> fewer queries than the optimal count, the best achievable fidelity decays polynomially in <em>d</em>, quantifying the sharp performance cliff near the threshold. The authors derive these results by expressing the optimal fidelity after <em>n</em> queries as a maximum over probability flows on a Bratteli diagram, a combinatorial structure encoding the representation theory of nested symmetric groups.</p><p>Unitary transposition is a canonical example of a quantum channel that cannot be implemented by any physical (completely positive) map, making its query complexity a fundamental question in quantum information theory. The results here settle the sequential-query version of that question to leading order, though as with all preprints this work has not yet undergone peer review and the claims await independent verification.</p></div>
+    <div class="post-source">Source: <a href="http://arxiv.org/abs/2612.51182v1" target="_blank" rel="noopener">http://arxiv.org/abs/2612.51182v1</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-psi">Ψ</div>
+    <div class="footer-note">THE SCHRÖDINGER EQUATION</div>
+  </div>
+</footer>
+
+</body>
+</html>
